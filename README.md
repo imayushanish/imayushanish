@@ -1,11 +1,11 @@
 # Ayush Anish — Credit, Risk & Bureau Analytics Portfolio
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Site-Visit_Portfolio-22d3ee?style=for-the-badge)](https://ayushanish.github.io/ayush-anish-portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/Live_Site-Visit_Portfolio-22d3ee?style=for-the-badge)](https://iamayushanish.github.io/ayush-anish-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-anish-615a34129)
 
 Interactive, animated portfolio dashboard showcasing **7 years of BFSI experience** across **TransUnion CIBIL**, **Axis Bank**, and **ICICI Bank** — specializing in credit risk analytics, bureau data intelligence, fraud analytics, and automated BI solutions.
 
-> **Live Demo:** https://ayushanish.github.io/ayush-anish-portfolio/ *(update this link if your GitHub username or repository name differs)*
+> **Live Demo:** https://iamayushanish.github.io/ayush-anish-portfolio/ *(update this link if your GitHub username or repository name differs)*
 
 ---
 
@@ -58,6 +58,6 @@ Interactive, animated portfolio dashboard showcasing **7 years of BFSI experienc
 ---
 
 ## Contact
-- **Email:** imayushanish@gmail.com
+- **Email:** imiamayushanish@gmail.com
 - **LinkedIn:** [linkedin.com/in/ayush-anish-615a34129](https://www.linkedin.com/in/ayush-anish-615a34129)
 - **Location:** Mumbai, Maharashtra, India
